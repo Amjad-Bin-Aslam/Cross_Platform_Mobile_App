@@ -15,7 +15,7 @@ const HomeScreen = () => {
   return (
     <View style={styles.container}>
       <Image source={PostImage} style={styles.image} />
-      <Text style={styles.title}>Welcome Notes App</Text>
+      <Text style={styles.title}>Welcome To Notes App</Text>
       <Text style={styles.subtitle}>Captures your thoughts anytime, anywhere.</Text>
 
       <TouchableOpacity
